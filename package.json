@@ -1,0 +1,11 @@
+{
+  "name": "repo-actividad-junior",
+  "version": "1.0.0",
+  "description": "Ejemplos de patrones de diseño, SOLID y Dependency Injection - Actividad individual",
+  "main": "index.js",
+  "scripts": {
+    "start": "node patterns/singleton.js"
+  },
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
